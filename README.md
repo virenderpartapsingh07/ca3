@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/virenderpartapsingh07/ca3/tree/master/0125-valid-palindrome) |
 | [0412-fizz-buzz](https://github.com/virenderpartapsingh07/ca3/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
@@ -56,5 +57,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/virenderpartapsingh07/ca3/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/virenderpartapsingh07/ca3/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
