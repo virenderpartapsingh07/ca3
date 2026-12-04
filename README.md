@@ -5,4 +5,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2235-add-two-integers](https://github.com/virenderpartapsingh07/ca3/tree/master/2235-add-two-integers) |
+| [2469-convert-the-temperature](https://github.com/virenderpartapsingh07/ca3/tree/master/2469-convert-the-temperature) |
 <!---LeetCode Topics End-->
